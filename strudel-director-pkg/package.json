@@ -1,0 +1,31 @@
+{
+  "name": "strudel-director",
+  "version": "1.0.0",
+  "description": "Agentic song director for Strudel live-coding REPL — fire sections, arrange songs, control strudel.cc from a dark UI",
+  "keywords": [
+    "strudel",
+    "tidal",
+    "livecoding",
+    "music",
+    "sequencer",
+    "chopped-and-screwed",
+    "memphis"
+  ],
+  "license": "MIT",
+  "author": "Ben <ben@titles.xyz>",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bin": {
+    "strudel-director": "./bin/strudel-director.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  }
+}
